@@ -1,16 +1,101 @@
-# React + Vite
+# StudentSpace – Student Name Manager
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## About the Project
 
-Currently, two official plugins are available:
+StudentSpace is a React-based Student Name Manager application developed as an assignment for the **BanoQabil Web Development Course**.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The instructor assigned us to build a Todo App-like application using React. I created StudentSpace, where users can add student names, view them in a list, and delete records.
 
-## React Compiler
+This project helped me practice React components, props, state management, and event handling.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Features
 
-## Expanding the ESLint configuration
+- Add a new student name.
+- Display student names in a directory.
+- Delete student names.
+- Automatically update the total student count.
+- Show Active or Empty list status.
+- Display the first letter of each student's name as an avatar.
+- Modern and responsive user interface.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Technologies Used
+
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Vite
+
+## React Concepts Practiced
+
+- Functional Components
+- Props
+- useState Hook
+- Event Handling
+- Array map() Method
+- Array filter() Method
+- Conditional Rendering
+
+## Project Structure
+
+```text
+student-name-app/
+├── public/
+├── src/
+│   ├── App.jsx
+│   ├── NameForm.jsx
+│   ├── NameList.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+├── index.html
+├── package.json
+├── package-lock.json
+├── .gitignore
+└── README.md
+```
+
+## How to Run the Project
+
+### 1. Clone Repository
+
+```bash
+git clone https://github.com/RabiaAbdulAziz313/StudentSpace-React-App.git
+```
+
+### 2. Open Project Folder
+
+```bash
+cd StudentSpace-React-App
+```
+
+### 3. Install Dependencies
+
+```bash
+npm install
+```
+
+### 4. Start Development Server
+
+```bash
+npm run dev
+```
+
+Open the localhost URL displayed in the terminal.
+
+## Learning Outcome
+
+Through this assignment, I learned how to create reusable React components, pass data through props, manage application state using useState, and handle user interactions.
+
+## Course Information
+
+**Course:** BanoQabil Web Development Course
+
+**Assignment:** React Todo App-Like Application
+
+**Project Name:** StudentSpace – Student Name Manager
+
+## Developed By
+
+**Rabia Abdul Aziz**
+
